@@ -1,3 +1,3 @@
 # GitHub PR Sandbox
 
-Practice the GitHub pull request workflow.
+Export merged pull requests to CSV with Python.

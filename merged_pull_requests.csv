@@ -1,0 +1,2 @@
+pr_number,pr_url,author_login,author_id,author_profile_url,merger_login,merger_id,merger_profile_url,additions,deletions,created_at,merged_at,time_to_merge_seconds
+1,https://github.com/TomOccon/github-pr-sandbox/pull/1,TomOccon,274105010,https://github.com/TomOccon,TomOccon,274105010,https://github.com/TomOccon,115,1,2026-12-08T17:36:32Z,2026-12-08T17:36:36Z,4
